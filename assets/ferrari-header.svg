@@ -18,7 +18,6 @@
 <path d="M560 0 H900 V244 H420 Z" fill="#d40000"/>
 <path d="M530 0 H552 L412 244 H390 Z" fill="#fff200"/>
 <path d="M600 0 H612 L472 244 H460 Z" fill="#000" opacity=".25"/>
-<text x="880" y="150" text-anchor="end" font-size="120" font-style="italic" fill="#000" opacity=".16" letter-spacing="-4">ROSSO</text>
 <text x="880" y="225" text-anchor="end" font-size="64" font-style="italic" fill="#fff" opacity=".9">N°16</text>
 <text x="878" y="40" text-anchor="end" font-size="13" fill="#fff200" letter-spacing="5" font-family="Arial,sans-serif">SCUDERIA DU CODE</text>
 <g class="title"><text x="36" y="104" font-size="46" font-style="italic" fill="#fff" letter-spacing="1">XX-THEGOAT-XX</text></g>

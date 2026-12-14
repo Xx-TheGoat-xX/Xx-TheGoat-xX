@@ -3,11 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Titillium+Web&weight=700&size=24&pause=1100&color=D40000&center=true&vCenter=true&width=560&lines=Salut+%F0%9F%91%8B+moi+c'est+TheGoat;Dev+Python+%C2%B7+HTML+%C2%B7+JavaScript;Forza+Ferrari+!+%F0%9F%94%B4%F0%9F%9F%A1;Toujours+%C3%A0+fond+%F0%9F%8F%81" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Titillium+Web&weight=700&size=24&pause=1600&color=D40000&center=true&vCenter=true&width=640&lines=%F0%9F%93%BB+Box%2C+box+!;Leave+me+alone%2C+I+know+what+I'm+doing.;Fernando+is+faster+than+you.;GP2+engine!+GP2!+Argh!;Multi+21%2C+Seb.+Multi+21.;We+are+checking...;Get+in+there%2C+Lewis!" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Giallo-Modena-FFF200?style=for-the-badge&labelColor=000000" alt="Giallo Modena"/>
   <img src="https://komarev.com/ghpvc/?username=Xx-TheGoat-xX&color=d40000&style=for-the-badge&label=Tifosi" alt="tifosi"/>
   <img src="https://img.shields.io/github/followers/Xx-TheGoat-xX?style=for-the-badge&color=d40000&labelColor=000000&label=Followers" alt="followers"/>
 </p>
