@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rosso-Corsa-D40000?style=for-the-badge&labelColor=000000" alt="Rosso Corsa"/>
   <img src="https://img.shields.io/badge/Giallo-Modena-FFF200?style=for-the-badge&labelColor=000000" alt="Giallo Modena"/>
   <img src="https://komarev.com/ghpvc/?username=Xx-TheGoat-xX&color=d40000&style=for-the-badge&label=Tifosi" alt="tifosi"/>
   <img src="https://img.shields.io/github/followers/Xx-TheGoat-xX?style=for-the-badge&color=d40000&labelColor=000000&label=Followers" alt="followers"/>
