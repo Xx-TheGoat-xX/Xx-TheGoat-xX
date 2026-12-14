@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Titillium+Web&weight=700&size=24&pause=1600&color=D40000&center=true&vCenter=true&width=640&lines=%F0%9F%93%BB+Box%2C+box+!;Leave+me+alone%2C+I+know+what+I'm+doing.;Fernando+is+faster+than+you.;GP2+engine!+GP2!+Argh!;Multi+21%2C+Seb.+Multi+21.;We+are+checking...;Get+in+there%2C+Lewis!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Titillium+Web&weight=700&size=24&pause=1600&color=D40000&center=true&vCenter=true&width=640&lines=%F0%9F%93%BB+Box%2C+box+!;I+am+stupid.+I+am+stupid.;Noooooooooo!;Leave+me+alone%2C+I+know+what+I'm+doing.;Fernando+is+faster+than+you.;GP2+engine!+GP2!+Argh!;Multi+21%2C+Seb.+Multi+21.;We+are+checking...;Get+in+there%2C+Lewis!" alt="Typing SVG"/>
 </p>
 
 <p align="center">
