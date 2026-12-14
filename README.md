@@ -4,7 +4,7 @@
 <!-- Texte qui s'écrit tout seul -->
 <p align="center">
   <a href="https://xx-thegoat-xx.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=DC0000&center=true&vCenter=true&width=520&lines=Salut+%F0%9F%91%8B+moi+c'est+TheGoat;Dev+Python+%26+bidouilleur+de+LED;Fan+de+F1+%F0%9F%8F%8E%EF%B8%8F;Toujours+en+train+de+coder..." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=DC0000&center=true&vCenter=true&width=520&lines=Salut+%F0%9F%91%8B+moi+c'est+TheGoat;Fan+de+F1+%F0%9F%8F%8E%EF%B8%8F;Toujours+en+train+de+coder..." alt="Typing SVG"/>
   </a>
 </p>
 
@@ -23,7 +23,6 @@
 
 | Projet | Description |
 |---|---|
-| 🏁 [**LED Race**](https://xx-thegoat-xx.github.io/led-race/) | Course à 2 joueurs sur bandeau LED WS2812 avec un Raspberry Pi Pico, pilotée en Bluetooth |
 | 🏎️ [**F1Race**](https://github.com/HugoatBike/F1Race) | Jeu de course F1 |
 
 ### 📊 Stats
