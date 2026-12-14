@@ -1,6 +1,6 @@
 // Génère grand-prix/grand-prix.svg : le calendrier de contributions façon Grand Prix.
 // Les feux de départ s'allument puis s'éteignent, la grille se remplit en rouge
-// (jaune pour les plus gros jours), une monoplace tourne sur la piste en dessous
+// (jaune pour les plus gros jours), le marquage de la piste défile en dessous
 // et les témoins de régime du volant s'allument selon la série en cours.
 //
 // Utilisation : GITHUB_TOKEN=... USERNAME=... node .github/scripts/grand-prix.mjs
@@ -52,48 +52,6 @@ function stats(days) {
   }
   return { best, current, top };
 }
-
-// Monoplace moderne vue de côté, nez vers la droite (sens de la course), réduite à environ 110 × 28 px
-const CAR = `<g transform="scale(.3)"><g class="f1">
-  <!-- aileron arrière : dérives, plans principal et volet, beam wing -->
-  <path d="M2 -74 H16 V-26 H6 Z" fill="#111"/>
-  <path d="M-2 -74 L44 -70 L44 -64 L-2 -66 Z" fill="#d40000"/>
-  <path d="M0 -62 L42 -60 L42 -56 L0 -57 Z" fill="#111"/>
-  <path d="M4 -34 L30 -32 L30 -29 L4 -30 Z" fill="#111"/>
-  <rect x="24" y="-58" width="4" height="30" fill="#111"/>
-  <!-- fond plat -->
-  <path d="M26 -6 H290 L296 -2 H22 Z" fill="#0d0d0d"/>
-  <!-- carrosserie -->
-  <path d="M20 -12 L20 -30 L60 -36 L120 -52 L146 -62 L150 -70 L170 -70 L174 -54 L210 -50 L246 -38 L314 -21 L338 -15 L338 -11 L250 -11 L178 -12 L160 -18 L104 -19 L84 -11 Z" fill="#d40000"/>
-  <!-- ombre basse et ponton creusé -->
-  <path d="M84 -11 L104 -19 L160 -18 L178 -12 Z" fill="#000" opacity=".55"/>
-  <path d="M170 -44 L184 -42 L180 -30 L170 -32 Z" fill="#0d0d0d"/>
-  <!-- prise d'air au-dessus du pilote -->
-  <path d="M150 -70 L170 -70 L168 -63 L152 -63 Z" fill="#0d0d0d"/>
-  <!-- aileron de requin -->
-  <path d="M30 -31 L120 -54 L146 -62 L144 -57 L120 -50 L32 -28 Z" fill="#9e0000"/>
-  <!-- bandes blanches -->
-  <path d="M58 -30 L140 -48 L176 -44 L176 -39 L140 -43 L58 -26 Z" fill="#fff"/>
-  <path d="M214 -44 L318 -19 L318 -16 L214 -39 Z" fill="#fff"/>
-  <!-- numéro -->
-  <text x="272" y="-21" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-style="italic" font-size="11" fill="#fff" transform="rotate(14 272 -21)">16</text>
-  <!-- casque + halo + rétro -->
-  <circle cx="190" cy="-54" r="8.5" fill="#fff"/>
-  <path d="M182 -56 A8.5 8.5 0 0 1 198 -58 L198 -53 L182 -52 Z" fill="#d40000"/>
-  <rect x="190" y="-56" width="9" height="4" rx="1" fill="#111"/>
-  <path d="M168 -60 C186 -74 206 -66 216 -48" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
-  <path d="M206 -62 L210 -48" stroke="#111" stroke-width="3"/>
-  <rect x="160" y="-52" width="8" height="4" rx="1" fill="#111"/>
-  <!-- aileron avant -->
-  <path d="M288 -6 L346 -10 L348 -4 L288 -2 Z" fill="#111"/>
-  <path d="M294 -13 L344 -16 L344 -12 L294 -10 Z" fill="#fff"/>
-  <path d="M344 -22 H352 V-2 H344 Z" fill="#111"/>
-  <!-- suspensions -->
-  <path d="M226 -32 L246 -21 M226 -20 L246 -17 M76 -22 L52 -18" stroke="#111" stroke-width="2"/>
-  <!-- roues 18 pouces : pneu, bande de gomme, enjoliveur -->
-  <g transform="translate(52 -21)"><circle r="21" fill="#0b0b0b"/><circle r="17" fill="none" stroke="#e8e8e8" stroke-width="1.2" opacity=".8"/><circle r="13" fill="#1d1d1d"/><g class="spin"><path d="M-13 0 H13 M0 -13 V13" stroke="#3a3a3a" stroke-width="2"/></g><circle r="3" fill="#d40000"/></g>
-  <g transform="translate(246 -21)"><circle r="21" fill="#0b0b0b"/><circle r="17" fill="none" stroke="#e8e8e8" stroke-width="1.2" opacity=".8"/><circle r="13" fill="#1d1d1d"/><g class="spin"><path d="M-13 0 H13 M0 -13 V13" stroke="#3a3a3a" stroke-width="2"/></g><circle r="3" fill="#d40000"/></g>
-</g></g>`;
 
 function render(cal) {
   const W = 900, H = 345;
@@ -162,10 +120,6 @@ function render(cal) {
   .rev{opacity:0;animation:rev .2s ease forwards,blink 1.2s steps(1) ${START + 2}s infinite}
   @keyframes rev{to{opacity:1}}
   @keyframes blink{50%{opacity:.25}}
-  .car{animation:lap 7s linear ${START}s infinite both}
-  @keyframes lap{from{transform:translateX(-140px)}to{transform:translateX(${W + 40}px)}}
-  .spin{animation:spin .3s linear infinite}
-  @keyframes spin{to{transform:rotate(360deg)}}
   .dash{animation:dash .4s linear infinite}
   @keyframes dash{to{transform:translateX(-40px)}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important}.c,.rev{opacity:1}.sl{opacity:0}}
@@ -174,8 +128,7 @@ function render(cal) {
 <rect width="${W}" height="${H}" fill="url(#carbon)"/>
 <rect width="${W}" height="6" fill="${RED}"/><rect y="6" width="${W}" height="3" fill="${YEL}"/>
 
-<text x="34" y="50" font-size="26" font-style="italic" fill="#fff" style="fill:#fff">GRAND PRIX</text>
-<text x="36" y="72" font-size="12" letter-spacing="4" style="fill:${YEL}">12 MOIS DE CODE</text>
+<text x="34" y="54" font-size="26" font-style="italic" fill="#fff" style="fill:#fff">GRAND PRIX</text>
 ${lights}
 <text x="642" y="66" font-size="9" letter-spacing="2">SÉRIE EN COURS</text>
 ${rev}
@@ -188,7 +141,6 @@ ${rev}
 <rect x="0" y="${trackY - 17}" width="${W}" height="34" fill="#202020"/>
 <g class="dash">${Array.from({ length: Math.ceil(W / 40) + 2 }, (_, i) => `<rect x="${i * 40}" y="${trackY - 1}" width="20" height="2" fill="#555"/>`).join('')}</g>
 <g transform="translate(0 ${trackY + 17})"><use href="#kerb"/></g>
-<g transform="translate(0 ${trackY + 9})"><g class="car">${CAR}</g></g>
 
 <g font-size="11" letter-spacing="1">
   <text x="48" y="${H - 22}"><tspan style="fill:${YEL}">${fmt(cal.totalContributions)}</tspan> CONTRIBUTIONS</text>
