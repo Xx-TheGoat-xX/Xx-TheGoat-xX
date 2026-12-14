@@ -16,7 +16,7 @@
 ### 🛠️ Ce que j'utilise
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,raspberrypi,git,github,vscode&theme=dark" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" alt="skills"/>
 </p>
 
 ### 🚀 Projets
