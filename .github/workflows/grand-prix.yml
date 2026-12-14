@@ -1,0 +1,35 @@
+name: Lancer le Grand Prix
+
+on:
+  schedule:
+    - cron: "0 2 * * *"   # tous les jours vers 3 h (heure de Paris)
+  workflow_dispatch:       # bouton "Run workflow" dans l'onglet Actions
+  push:
+    branches: [main]
+    paths: [".github/scripts/grand-prix.mjs", ".github/workflows/grand-prix.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Dessiner le Grand Prix
+        run: node .github/scripts/grand-prix.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add grand-prix/grand-prix.svg
+          if git commit -m "Grand Prix mis à jour"; then
+            git push
+          fi

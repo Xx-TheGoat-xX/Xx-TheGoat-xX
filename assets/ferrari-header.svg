@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<defs>
+  <pattern id="carbon" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#0e0e0e"/><rect width="4" height="4" fill="#161616"/><rect x="4" y="4" width="4" height="4" fill="#161616"/></pattern>
+  <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+  text{font-family:"Arial Black","Helvetica Neue",Arial,sans-serif;font-weight:900}
+  .drive{animation:drive 1.6s cubic-bezier(.15,.8,.25,1) both}
+  @keyframes drive{from{transform:translateX(-700px)}}
+  .idle{animation:idle .12s ease-in-out infinite alternate}
+  @keyframes idle{to{transform:translateY(-.8px)}}
+  .spin{animation:spin .25s linear 6 both}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .sl{opacity:0;animation:sl 1.4s ease-out both}
+  @keyframes sl{0%{opacity:0;transform:translateX(-200px)}30%{opacity:.6}100%{opacity:0;transform:translateX(60px)}}
+  .title{animation:title .9s cubic-bezier(.2,.9,.3,1) .9s both}
+  @keyframes title{from{opacity:0;transform:translateX(-60px) skewX(-25deg)}}
+  .sub{animation:fade .8s ease 1.5s both}
+  @keyframes fade{from{opacity:0}}
+  .shine{animation:shine 4s ease-in-out 2.5s infinite both}
+  @keyframes shine{0%{transform:translateX(-300px)}40%,100%{transform:translateX(950px)}}
+  .light{animation:light 3s steps(1) infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="900" height="260" fill="url(#carbon)"/>
+<path d="M560 0 H900 V244 H420 Z" fill="#d40000"/>
+<path d="M530 0 H552 L412 244 H390 Z" fill="#fff200"/>
+<path d="M600 0 H612 L472 244 H460 Z" fill="#000" opacity=".25"/>
+<text x="880" y="150" text-anchor="end" font-size="120" font-style="italic" fill="#000" opacity=".16" letter-spacing="-4">ROSSO</text>
+<text x="880" y="225" text-anchor="end" font-size="64" font-style="italic" fill="#fff" opacity=".9">N°16</text>
+<text x="878" y="40" text-anchor="end" font-size="13" fill="#fff200" letter-spacing="5" font-family="Arial,sans-serif">SCUDERIA DU CODE</text>
+<g class="title"><text x="36" y="90" font-size="46" font-style="italic" fill="#fff" letter-spacing="1">XX-THEGOAT-XX</text></g>
+<rect x="36" y="106" width="250" height="6" fill="#d40000" class="sub"/><rect x="290" y="106" width="40" height="6" fill="#fff200" class="sub"/>
+<text class="sub" x="38" y="140" font-size="15" fill="#fff200" letter-spacing="4" font-family="Arial,sans-serif" font-weight="700">ROSSO CORSA · PYTHON · HTML · JS</text>
+<rect class="sl" style="animation-delay:0.15s" x="0" y="170" width="60" height="2" fill="#fff" opacity=".5"/><rect class="sl" style="animation-delay:0.22s" x="-20" y="190" width="80" height="2" fill="#fff" opacity=".5"/><rect class="sl" style="animation-delay:0.29s" x="0" y="206" width="55" height="2" fill="#fff" opacity=".5"/><rect class="sl" style="animation-delay:0.36s" x="0" y="222" width="62" height="2" fill="#fff" opacity=".5"/><rect class="sl" style="animation-delay:0.43s" x="10" y="184" width="40" height="2" fill="#fff" opacity=".5"/>
+<g transform="translate(70 236)"><g class="drive"><g class="idle">
+<g id="car">
+  <!-- aileron arrière -->
+  <path d="M262 -58 h34 v10 h-30 z" fill="#1a1a1a"/><rect x="272" y="-48" width="6" height="26" fill="#1a1a1a"/>
+  <path d="M258 -62 h42 l-2 6 h-40 z" fill="#d40000"/>
+  <!-- carrosserie -->
+  <path d="M0 -10 L60 -16 L120 -22 L150 -34 L178 -36 L190 -52 L214 -54 L232 -40 L270 -36 L300 -30 L300 -8 L0 -4 Z" fill="#d40000"/>
+  <path d="M150 -34 L178 -36 L190 -52 L214 -54 L222 -46 L196 -44 L186 -32 Z" fill="#a30000"/>
+  <!-- halo + casque -->
+  <path d="M168 -36 q22 -26 52 -6" fill="none" stroke="#111" stroke-width="4"/>
+  <circle cx="190" cy="-38" r="9" fill="#fff200"/><path d="M182 -40 h16 v5 h-16 z" fill="#111"/>
+  <!-- bande jaune + numéro -->
+  <path d="M60 -15 L230 -27 L232 -22 L60 -11 Z" fill="#fff200"/>
+  <text x="250" y="-14" font-size="13" font-weight="900" font-style="italic" fill="#fff">16</text>
+  <!-- aileron avant -->
+  <path d="M-8 -2 h58 v6 h-62 z" fill="#1a1a1a"/><path d="M-10 -8 h14 v12 h-14 z" fill="#d40000"/>
+  <!-- fond plat -->
+  <rect x="40" y="-6" width="250" height="5" fill="#111"/>
+  <!-- roues -->
+  <g transform="translate(62 0)"><circle r="21" fill="#0a0a0a"/><circle r="12" fill="#2a2a2a"/><g class="spin"><path d="M-12 0 h24 M0 -12 v24" stroke="#666" stroke-width="2"/></g><circle r="21" fill="none" stroke="#fff200" stroke-width="1.5" stroke-dasharray="8 6"/></g>
+  <g transform="translate(250 0)"><circle r="23" fill="#0a0a0a"/><circle r="13" fill="#2a2a2a"/><g class="spin"><path d="M-13 0 h26 M0 -13 v26" stroke="#666" stroke-width="2"/></g><circle r="23" fill="none" stroke="#fff200" stroke-width="1.5" stroke-dasharray="8 6"/></g>
+</g></g></g></g>
+<rect class="shine" x="0" y="0" width="160" height="244" fill="url(#shine)" transform="skewX(-20)"/>
+<rect x="0" y="244" width="15" height="8" fill="#fff"/><rect x="0" y="252" width="15" height="8" fill="#000"/><rect x="15" y="244" width="15" height="8" fill="#000"/><rect x="15" y="252" width="15" height="8" fill="#fff"/><rect x="30" y="244" width="15" height="8" fill="#fff"/><rect x="30" y="252" width="15" height="8" fill="#000"/><rect x="45" y="244" width="15" height="8" fill="#000"/><rect x="45" y="252" width="15" height="8" fill="#fff"/><rect x="60" y="244" width="15" height="8" fill="#fff"/><rect x="60" y="252" width="15" height="8" fill="#000"/><rect x="75" y="244" width="15" height="8" fill="#000"/><rect x="75" y="252" width="15" height="8" fill="#fff"/><rect x="90" y="244" width="15" height="8" fill="#fff"/><rect x="90" y="252" width="15" height="8" fill="#000"/><rect x="105" y="244" width="15" height="8" fill="#000"/><rect x="105" y="252" width="15" height="8" fill="#fff"/><rect x="120" y="244" width="15" height="8" fill="#fff"/><rect x="120" y="252" width="15" height="8" fill="#000"/><rect x="135" y="244" width="15" height="8" fill="#000"/><rect x="135" y="252" width="15" height="8" fill="#fff"/><rect x="150" y="244" width="15" height="8" fill="#fff"/><rect x="150" y="252" width="15" height="8" fill="#000"/><rect x="165" y="244" width="15" height="8" fill="#000"/><rect x="165" y="252" width="15" height="8" fill="#fff"/><rect x="180" y="244" width="15" height="8" fill="#fff"/><rect x="180" y="252" width="15" height="8" fill="#000"/><rect x="195" y="244" width="15" height="8" fill="#000"/><rect x="195" y="252" width="15" height="8" fill="#fff"/><rect x="210" y="244" width="15" height="8" fill="#fff"/><rect x="210" y="252" width="15" height="8" fill="#000"/><rect x="225" y="244" width="15" height="8" fill="#000"/><rect x="225" y="252" width="15" height="8" fill="#fff"/><rect x="240" y="244" width="15" height="8" fill="#fff"/><rect x="240" y="252" width="15" height="8" fill="#000"/><rect x="255" y="244" width="15" height="8" fill="#000"/><rect x="255" y="252" width="15" height="8" fill="#fff"/><rect x="270" y="244" width="15" height="8" fill="#fff"/><rect x="270" y="252" width="15" height="8" fill="#000"/><rect x="285" y="244" width="15" height="8" fill="#000"/><rect x="285" y="252" width="15" height="8" fill="#fff"/><rect x="300" y="244" width="15" height="8" fill="#fff"/><rect x="300" y="252" width="15" height="8" fill="#000"/><rect x="315" y="244" width="15" height="8" fill="#000"/><rect x="315" y="252" width="15" height="8" fill="#fff"/><rect x="330" y="244" width="15" height="8" fill="#fff"/><rect x="330" y="252" width="15" height="8" fill="#000"/><rect x="345" y="244" width="15" height="8" fill="#000"/><rect x="345" y="252" width="15" height="8" fill="#fff"/><rect x="360" y="244" width="15" height="8" fill="#fff"/><rect x="360" y="252" width="15" height="8" fill="#000"/><rect x="375" y="244" width="15" height="8" fill="#000"/><rect x="375" y="252" width="15" height="8" fill="#fff"/><rect x="390" y="244" width="15" height="8" fill="#fff"/><rect x="390" y="252" width="15" height="8" fill="#000"/><rect x="405" y="244" width="15" height="8" fill="#000"/><rect x="405" y="252" width="15" height="8" fill="#fff"/><rect x="420" y="244" width="15" height="8" fill="#fff"/><rect x="420" y="252" width="15" height="8" fill="#000"/><rect x="435" y="244" width="15" height="8" fill="#000"/><rect x="435" y="252" width="15" height="8" fill="#fff"/><rect x="450" y="244" width="15" height="8" fill="#fff"/><rect x="450" y="252" width="15" height="8" fill="#000"/><rect x="465" y="244" width="15" height="8" fill="#000"/><rect x="465" y="252" width="15" height="8" fill="#fff"/><rect x="480" y="244" width="15" height="8" fill="#fff"/><rect x="480" y="252" width="15" height="8" fill="#000"/><rect x="495" y="244" width="15" height="8" fill="#000"/><rect x="495" y="252" width="15" height="8" fill="#fff"/><rect x="510" y="244" width="15" height="8" fill="#fff"/><rect x="510" y="252" width="15" height="8" fill="#000"/><rect x="525" y="244" width="15" height="8" fill="#000"/><rect x="525" y="252" width="15" height="8" fill="#fff"/><rect x="540" y="244" width="15" height="8" fill="#fff"/><rect x="540" y="252" width="15" height="8" fill="#000"/><rect x="555" y="244" width="15" height="8" fill="#000"/><rect x="555" y="252" width="15" height="8" fill="#fff"/><rect x="570" y="244" width="15" height="8" fill="#fff"/><rect x="570" y="252" width="15" height="8" fill="#000"/><rect x="585" y="244" width="15" height="8" fill="#000"/><rect x="585" y="252" width="15" height="8" fill="#fff"/><rect x="600" y="244" width="15" height="8" fill="#fff"/><rect x="600" y="252" width="15" height="8" fill="#000"/><rect x="615" y="244" width="15" height="8" fill="#000"/><rect x="615" y="252" width="15" height="8" fill="#fff"/><rect x="630" y="244" width="15" height="8" fill="#fff"/><rect x="630" y="252" width="15" height="8" fill="#000"/><rect x="645" y="244" width="15" height="8" fill="#000"/><rect x="645" y="252" width="15" height="8" fill="#fff"/><rect x="660" y="244" width="15" height="8" fill="#fff"/><rect x="660" y="252" width="15" height="8" fill="#000"/><rect x="675" y="244" width="15" height="8" fill="#000"/><rect x="675" y="252" width="15" height="8" fill="#fff"/><rect x="690" y="244" width="15" height="8" fill="#fff"/><rect x="690" y="252" width="15" height="8" fill="#000"/><rect x="705" y="244" width="15" height="8" fill="#000"/><rect x="705" y="252" width="15" height="8" fill="#fff"/><rect x="720" y="244" width="15" height="8" fill="#fff"/><rect x="720" y="252" width="15" height="8" fill="#000"/><rect x="735" y="244" width="15" height="8" fill="#000"/><rect x="735" y="252" width="15" height="8" fill="#fff"/><rect x="750" y="244" width="15" height="8" fill="#fff"/><rect x="750" y="252" width="15" height="8" fill="#000"/><rect x="765" y="244" width="15" height="8" fill="#000"/><rect x="765" y="252" width="15" height="8" fill="#fff"/><rect x="780" y="244" width="15" height="8" fill="#fff"/><rect x="780" y="252" width="15" height="8" fill="#000"/><rect x="795" y="244" width="15" height="8" fill="#000"/><rect x="795" y="252" width="15" height="8" fill="#fff"/><rect x="810" y="244" width="15" height="8" fill="#fff"/><rect x="810" y="252" width="15" height="8" fill="#000"/><rect x="825" y="244" width="15" height="8" fill="#000"/><rect x="825" y="252" width="15" height="8" fill="#fff"/><rect x="840" y="244" width="15" height="8" fill="#fff"/><rect x="840" y="252" width="15" height="8" fill="#000"/><rect x="855" y="244" width="15" height="8" fill="#000"/><rect x="855" y="252" width="15" height="8" fill="#fff"/><rect x="870" y="244" width="15" height="8" fill="#fff"/><rect x="870" y="252" width="15" height="8" fill="#000"/><rect x="885" y="244" width="15" height="8" fill="#000"/><rect x="885" y="252" width="15" height="8" fill="#fff"/>
+</svg>

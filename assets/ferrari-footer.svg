@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110">
+<style>text{font-family:"Arial Black",Arial,sans-serif}
+.flag{animation:wave .8s ease-in-out infinite alternate;transform-origin:0 0}
+@keyframes wave{from{transform:skewY(-6deg) scaleX(.94)}to{transform:skewY(5deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="110" fill="#0e0e0e"/>
+<rect y="0" width="900" height="6" fill="#d40000"/><rect y="6" width="900" height="3" fill="#fff200"/>
+<g transform="translate(300 32)"><rect x="-4" y="-6" width="4" height="74" fill="#888"/><g class="flag"><rect width="140" height="56" fill="#000"/><rect x="0" y="0" width="14" height="14" fill="#fff"/><rect x="28" y="0" width="14" height="14" fill="#fff"/><rect x="56" y="0" width="14" height="14" fill="#fff"/><rect x="84" y="0" width="14" height="14" fill="#fff"/><rect x="112" y="0" width="14" height="14" fill="#fff"/><rect x="14" y="14" width="14" height="14" fill="#fff"/><rect x="42" y="14" width="14" height="14" fill="#fff"/><rect x="70" y="14" width="14" height="14" fill="#fff"/><rect x="98" y="14" width="14" height="14" fill="#fff"/><rect x="126" y="14" width="14" height="14" fill="#fff"/><rect x="0" y="28" width="14" height="14" fill="#fff"/><rect x="28" y="28" width="14" height="14" fill="#fff"/><rect x="56" y="28" width="14" height="14" fill="#fff"/><rect x="84" y="28" width="14" height="14" fill="#fff"/><rect x="112" y="28" width="14" height="14" fill="#fff"/><rect x="14" y="42" width="14" height="14" fill="#fff"/><rect x="42" y="42" width="14" height="14" fill="#fff"/><rect x="70" y="42" width="14" height="14" fill="#fff"/><rect x="98" y="42" width="14" height="14" fill="#fff"/><rect x="126" y="42" width="14" height="14" fill="#fff"/></g></g>
+<text x="470" y="68" font-size="26" font-style="italic" fill="#fff" letter-spacing="2">FIN DE COURSE</text>
+</svg>
